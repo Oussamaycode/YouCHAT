@@ -1,0 +1,53 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "flags": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "instruction": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "category": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "intent": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "response": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "instruction_clean": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "response_clean": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "chat_text": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "messages": {
+      "feature": {
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

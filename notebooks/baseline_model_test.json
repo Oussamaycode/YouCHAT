@@ -1,0 +1,56 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "test_date": "2026-12-11T10:16:16.649985",
+  "test_cases": [
+    {
+      "instruction": "i have a question about cancelling order {{Order Number}}",
+      "intent": "cancel_order"
+    },
+    {
+      "instruction": "where is my order {{Order Number}}?",
+      "intent": "track_order"
+    },
+    {
+      "instruction": "I want to change my shipping address",
+      "intent": "change_shipping_address"
+    },
+    {
+      "instruction": "what payment methods do you accept?",
+      "intent": "check_payment_methods"
+    }
+  ],
+  "observations": {
+    "strengths": [
+      "Comprend les instructions",
+      "Génère du texte cohérent",
+      "Identifie le domaine"
+    ],
+    "limitations": [
+      "Réponses génériques",
+      "Hallucinations possibles",
+      "Ton non spécialisé"
+    ]
+  },
+  "responses": [
+    {
+      "instruction": "i have a question about cancelling order {{Order Number}}",
+      "expected_intent": "cancel_order",
+      "model_response": "I'm sorry, but I don't see an \"Order Number\" in your message. Could you please provide more information or clarify what you're asking? I'll do my best to help you with any questions you may have."
+    },
+    {
+      "instruction": "where is my order {{Order Number}}?",
+      "expected_intent": "track_order",
+      "model_response": "I'm sorry, but I don't have access to your specific order number or the ability to track orders for you directly. However, if you're using an online shopping platform like Amazon, you can usually find your order by entering your order number in the search bar on their website.\n\nIf you're not sure how to do this, here's what you can try:\n\n1. Go to the \"My Account\" section of the website.\n2. Click on the \"Orders\" tab.\n3. Enter your order number in the search bar at the top of the page.\n4. Your order should appear in the list of recent orders.\n\nIf you're still having trouble finding your order, please provide me with more information about the product and any other details that might help me assist you better."
+    },
+    {
+      "instruction": "I want to change my shipping address",
+      "expected_intent": "change_shipping_address",
+      "model_response": "Sure, I'd be happy to help you with that! To update your shipping address, please follow these steps:\n\n1. Log in to your account on the website or app where you made your purchase.\n2. Look for an option to \"My Account\" or \"Account Settings.\"\n3. Click on it and then select \"Shipping Address.\"\n4. Enter your new shipping address details including street name, apartment number (if applicable), city, state/province, country, and postal code.\n5. Make sure to verify all information before submitting.\n\nIf you're using a third-party service like USPS or FedEx, you may need to contact their customer service directly to update your shipping address. They can provide specific instructions based on your carrier's policies.\n\nPlease let me know if you have any questions or if there's anything else I can assist you with!"
+    },
+    {
+      "instruction": "what payment methods do you accept?",
+      "expected_intent": "check_payment_methods",
+      "model_response": "We accept major credit cards, debit cards, and PayPal for payments. Please note that we may not be able to process transactions from certain countries or regions due to legal restrictions. If you have any questions about our payment options, please don't hesitate to contact us."
+    }
+  ]
+}
